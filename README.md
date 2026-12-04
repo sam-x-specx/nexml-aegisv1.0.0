@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # NEXML v1.0.0 — Aegis
+=======
+# NEXML v1.0.0 — "Aegis"
+>>>>>>> 163dcb8c58b8042027ea5b044e4e4c91bceebfa2
 
 **Nonlinear Evolutionary eXtensible Mathematical Learning**
 

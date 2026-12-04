@@ -1,3 +1,4 @@
+
 [build-system]
 requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
@@ -8,15 +9,25 @@ version = "1.0.0"
 description = "NEXML v1.0.0 'Aegis': Nonlinear Evolutionary eXtensible Mathematical Learning — model-agnostic ML failure diagnosis, label quality analysis, and validated recovery for classification and regression."
 readme = "README.md"
 requires-python = ">=3.10"
-authors = [{name = "NEXML Research"}]
-license = {text = "MIT"}
+
+authors = [
+    { name = "Sam", email = "sam.sahoos20050@gmail.com" }
+]
+
+maintainers = [
+    { name = "Sam", email = "sam.sahoos20050@gmail.com" }
+]
+
+license = { text = "MIT" }
+
 keywords = [
     "machine-learning", "mlops", "model-monitoring", "data-drift",
     "concept-drift", "label-quality", "model-reliability",
     "failure-diagnosis", "validated-recovery", "nexml",
 ]
+
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
+    "Development Status :: 4 - Beta",
     "Intended Audience :: Developers",
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
@@ -28,6 +39,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
     "Typing :: Typed",
 ]
+
 dependencies = [
     "numpy>=1.24",
     "pandas>=2.0",
@@ -40,16 +52,20 @@ explain = ["shap>=0.44"]
 streaming = ["river>=0.21"]
 tuning = ["optuna>=3.4"]
 dev = ["pytest>=7.4", "ruff>=0.4"]
+
 all = [
-    "shap>=0.44", "river>=0.21", "optuna>=3.4",
-    "pytest>=7.4", "ruff>=0.4",
+    "shap>=0.44",
+    "river>=0.21",
+    "optuna>=3.4",
+    "pytest>=7.4",
+    "ruff>=0.4",
 ]
 
 [project.urls]
-Homepage = "https://github.com/nexml/nexml"
-Documentation = "https://nexml.readthedocs.io"
-Repository = "https://github.com/nexml/nexml"
-Issues = "https://github.com/nexml/nexml/issues"
+Homepage = "https://github.com/sam-x-specx/nexml-aegisv1.0.0"
+Documentation = "https://github.com/sam-x-specx/nexml-aegisv1.0.0"
+Repository = "https://github.com/sam-x-specx/nexml-aegisv1.0.0"
+Issues = "https://github.com/sam-x-specx/nexml-aegisv1.0.0"
 
 [project.scripts]
 nexml = "nexml.__main__:main"
