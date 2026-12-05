@@ -1,0 +1,71 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nexml"
+version = "1.0.0"
+description = "NEXML v1.0.0 'Aegis': Nonlinear Evolutionary eXtensible Mathematical Learning — model-agnostic ML failure diagnosis, label quality analysis, and validated recovery for classification and regression."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "NEXML Research"}]
+license = {text = "MIT"}
+keywords = [
+    "machine-learning", "mlops", "model-monitoring", "data-drift",
+    "concept-drift", "label-quality", "model-reliability",
+    "failure-diagnosis", "validated-recovery", "nexml",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Typing :: Typed",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+explain = ["shap>=0.44"]
+streaming = ["river>=0.21"]
+tuning = ["optuna>=3.4"]
+dev = ["pytest>=7.4", "ruff>=0.4"]
+all = [
+    "shap>=0.44", "river>=0.21", "optuna>=3.4",
+    "pytest>=7.4", "ruff>=0.4",
+]
+
+[project.urls]
+Homepage = "https://github.com/nexml/nexml"
+Documentation = "https://nexml.readthedocs.io"
+Repository = "https://github.com/nexml/nexml"
+Issues = "https://github.com/nexml/nexml/issues"
+
+[project.scripts]
+nexml = "nexml.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["nexml*"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-q"
+testpaths = ["tests"]
