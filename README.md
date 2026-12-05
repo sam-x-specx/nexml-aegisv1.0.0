@@ -1,4 +1,4 @@
-# NEXML v1.0.1 — "Aegis"
+# NEXML v1.0.0 — "Aegis"
 
 **Nonlinear Evolutionary eXtensible Mathematical Learning**
 
